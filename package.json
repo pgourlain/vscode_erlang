@@ -670,7 +670,7 @@
 		"@vscode/test-electron": "^3.1.0",
 		"@vscode/vsce": "^3.9.2",
 		"eslint": "^8.26.0",
-		"glob": "^7.1.4",
+		"glob": "^14.0.6",
 		"gulp": "^5.0.0",
 		"mocha": "^10.8.2",
 		"playwright": "^1.63.0",
